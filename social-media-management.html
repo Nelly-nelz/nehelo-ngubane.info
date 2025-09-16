@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Social Media Management - My Business</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <style>
+        .service-hero {
+            background: linear-gradient(135deg, #9B6B6E 0%, #7a5456 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .service-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            padding: 0;
+            margin-top: 0;
+        }
+        
+        .service-hero p {
+            font-size: 1.3rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem auto;
+            max-width: 1000px;
+            padding: 0 2rem;
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid #9B6B6E;
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 8px 25px rgba(155, 107, 110, 0.2);
+        }
+        
+        .feature-card h3 {
+            color: #9B6B6E;
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+        
+        .pricing-section {
+            background: linear-gradient(135deg, #f4f6f8 0%, #e8ecef 100%);
+            padding: 3rem 2rem;
+            margin: 3rem 0;
+            text-align: center;
+        }
+        
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 900px;
+            margin: 2rem auto;
+        }
+        
+        .pricing-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            position: relative;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .pricing-card.featured {
+            border: 3px solid #9B6B6E;
+            transform: scale(1.05);
+        }
+        
+        .pricing-card h3 {
+            color: #9B6B6E;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .price {
+            font-size: 2.5rem;
+            color: #020508;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        
+        .price span {
+            font-size: 1rem;
+            color: #666;
+        }
+        
+        .features-list {
+            list-style: none;
+            padding: 0;
+            margin: 2rem 0;
+            text-align: left;
+        }
+        
+        .features-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .features-list li:before {
+            content: "✓";
+            color: #9B6B6E;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+        
+        .cta-section {
+            background: #020508;
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            margin: 3rem 0;
+        }
+        
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-button {
+            background: #9B6B6E;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+            text-decoration: none;
+            margin-top: 1rem;
+        }
+        
+        .cta-button:hover {
+            background: #7a5456;
+            transform: scale(1.05);
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin: 2rem auto;
+            padding: 0.8rem 1.5rem;
+            background: #9B6B6E;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.3s ease;
+        }
+        
+        .back-link:hover {
+            background: #7a5456;
+        }
+    </style>
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#contact">Contact Me</a>
+    </nav>
+
+    <div class="service-hero">
+        <h1>Social Media Management</h1>
+        <p>Transform your social media presence with strategic content creation, community management, and data-driven growth strategies that deliver real results.</p>
+    </div>
+
+    <div style="text-align: center; margin: 2rem;">
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </div>
+
+    <div class="features-grid">
+        <div class="feature-card">
+            <h3>Content Strategy & Creation</h3>
+            <p>Develop compelling content calendars tailored to your brand voice. I create engaging posts, graphics, and videos that resonate with your target audience and drive meaningful engagement across all platforms.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Community Management</h3>
+            <p>Build authentic relationships with your audience through timely responses, proactive engagement, and community building strategies that turn followers into loyal customers and brand advocates.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Analytics & Reporting</h3>
+            <p>Track performance with detailed monthly reports showing growth metrics, engagement rates, and ROI. Use data-driven insights to continuously optimize your social media strategy for maximum impact.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Platform Management</h3>
+            <p>Expert management across Facebook, Instagram, Twitter, LinkedIn, and TikTok. Each platform is optimized with platform-specific strategies to maximize reach and engagement for your unique audience.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Paid Social Advertising</h3>
+            <p>Strategic ad campaigns that target your ideal customers with precision. From awareness to conversion, I create and manage paid social campaigns that deliver measurable results and strong ROI.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Brand Consistency</h3>
+            <p>Maintain consistent brand messaging and visual identity across all social platforms. I ensure your brand voice remains authentic and recognizable, building trust and credibility with your audience.</p>
+        </div>
+    </div>
+
+    <div class="pricing-section">
+        <h2>Social Media Management Packages</h2>
+        <p>Choose the package that best fits your business needs and growth goals</p>
+        
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Starter</h3>
+                <div class="price">R2,500<span>/month</span></div>
+                <ul class="features-list">
+                    <li>2 Social Media Platforms</li>
+                    <li>8 Posts per Month</li>
+                    <li>Basic Graphics Design</li>
+                    <li>Monthly Analytics Report</li>
+                    <li>Community Management</li>
+                    <li>Email Support</li>
+                </ul>
+                <button class="cta-button">Get Started</button>
+            </div>
+            
+            <div class="pricing-card featured">
+                <h3>Professional</h3>
+                <div class="price">R4,500<span>/month</span></div>
+                <ul class="features-list">
+                    <li>4 Social Media Platforms</li>
+                    <li>20 Posts per Month</li>
+                    <li>Custom Graphics & Videos</li>
+                    <li>Bi-weekly Analytics Reports</li>
+                    <li>Advanced Community Management</li>
+                    <li>Content Calendar Planning</li>
+                    <li>Hashtag Research & Strategy</li>
+                    <li>Priority Support</li>
+                </ul>
+                <button class="cta-button">Most Popular</button>
+            </div>
+            
+            <div class="pricing-card">
+                <h3>Enterprise</h3>
+                <div class="price">R7,500<span>/month</span></div>
+                <ul class="features-list">
+                    <li>All Social Media Platforms</li>
+                    <li>40+ Posts per Month</li>
+                    <li>Premium Content Creation</li>
+                    <li>Weekly Analytics & Strategy Calls</li>
+                    <li>24/7 Community Management</li>
+                    <li>Paid Advertising Management</li>
+                    <li>Influencer Collaboration</li>
+                    <li>Dedicated Account Manager</li>
+                </ul>
+                <button class="cta-button">Contact for Details</button>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h2>Why Choose My Social Media Management?</h2>
+        <p>With years of experience in digital marketing and a proven track record of growing businesses online, I understand what it takes to create social media strategies that deliver real results. My approach combines creativity with data-driven insights to ensure your social media presence not only looks great but also drives meaningful business growth.</p>
+        
+        <p>I work closely with each client to understand their unique brand, target audience, and business objectives. This personalized approach ensures that every post, every interaction, and every strategy is aligned with your specific goals and delivers maximum impact for your investment.</p>
+    </div>
+
+    <div class="cta-section">
+        <h2>Ready to Transform Your Social Media Presence?</h2>
+        <p>Let's discuss how I can help grow your business through strategic social media management.</p>
+        <a href="mailto:nehelomngubane.info" class="cta-button">Start Your Social Media Journey</a>
+        <br>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">Or call me at +27 662 161 739 for a free consultation</p>
+    </div>
+
+    <footer>
+        <p>Copyright &copy; 2023 My Business</p>
+    </footer>
+</body>
+</html>

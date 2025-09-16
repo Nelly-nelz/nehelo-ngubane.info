@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Web Development & Design - My Business</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <style>
+        .service-hero {
+            background: linear-gradient(135deg, #9B6B6E 0%, #7a5456 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .service-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            padding: 0;
+            margin-top: 0;
+        }
+        
+        .service-hero p {
+            font-size: 1.3rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem auto;
+            max-width: 1000px;
+            padding: 0 2rem;
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid #9B6B6E;
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 8px 25px rgba(155, 107, 110, 0.2);
+        }
+        
+        .feature-card h3 {
+            color: #9B6B6E;
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+        
+        .pricing-section {
+            background: linear-gradient(135deg, #f4f6f8 0%, #e8ecef 100%);
+            padding: 3rem 2rem;
+            margin: 3rem 0;
+            text-align: center;
+        }
+        
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 900px;
+            margin: 2rem auto;
+        }
+        
+        .pricing-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            position: relative;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .pricing-card.featured {
+            border: 3px solid #9B6B6E;
+            transform: scale(1.05);
+        }
+        
+        .pricing-card h3 {
+            color: #9B6B6E;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .price {
+            font-size: 2.5rem;
+            color: #020508;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        
+        .price span {
+            font-size: 1rem;
+            color: #666;
+        }
+        
+        .features-list {
+            list-style: none;
+            padding: 0;
+            margin: 2rem 0;
+            text-align: left;
+        }
+        
+        .features-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .features-list li:before {
+            content: "✓";
+            color: #9B6B6E;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+        
+        .cta-section {
+            background: #020508;
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            margin: 3rem 0;
+        }
+        
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-button {
+            background: #9B6B6E;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+            text-decoration: none;
+            margin-top: 1rem;
+        }
+        
+        .cta-button:hover {
+            background: #7a5456;
+            transform: scale(1.05);
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin: 2rem auto;
+            padding: 0.8rem 1.5rem;
+            background: #9B6B6E;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.3s ease;
+        }
+        
+        .back-link:hover {
+            background: #7a5456;
+        }
+        
+        .tech-stack {
+            background: #f8f9fa;
+            padding: 2rem;
+            margin: 3rem auto;
+            max-width: 800px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        
+        .tech-icons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .tech-item {
+            background: white;
+            padding: 1rem;
+            border-radius: 10px;
+            box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+            font-weight: bold;
+            color: #9B6B6E;
+        }
+    </style>
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#contact">Contact Me</a>
+    </nav>
+
+    <div class="service-hero">
+        <h1>Web Development & Design</h1>
+        <p>Create stunning, responsive websites that drive results. From simple landing pages to complex web applications, I build digital experiences that engage users and grow your business.</p>
+    </div>
+
+    <div style="text-align: center; margin: 2rem;">
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </div>
+
+    <div class="features-grid">
+        <div class="feature-card">
+            <h3>Custom Website Design</h3>
+            <p>Unique, visually stunning websites tailored to your brand identity. I create modern, user-friendly designs that reflect your business values and appeal to your target audience across all devices and screen sizes.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Responsive Development</h3>
+            <p>Mobile-first websites that look and perform perfectly on all devices. Your site will provide an optimal viewing experience across desktops, tablets, and smartphones, ensuring you never lose potential customers.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>E-commerce Solutions</h3>
+            <p>Complete online store development with secure payment processing, inventory management, and user-friendly shopping experiences. Turn your products into profit with professional e-commerce websites.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Content Management Systems</h3>
+            <p>Easy-to-update websites built on popular CMS platforms like WordPress. Take control of your content with intuitive admin panels that allow you to update your site without technical knowledge.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Performance Optimization</h3>
+            <p>Lightning-fast websites optimized for speed and search engines. I ensure your site loads quickly, ranks well in Google, and provides an excellent user experience that keeps visitors engaged.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Maintenance & Support</h3>
+            <p>Ongoing website maintenance, security updates, and technical support. Keep your website running smoothly with regular backups, security monitoring, and prompt issue resolution.</p>
+        </div>
+    </div>
+
+    <div class="tech-stack">
+        <h2>Technologies I Work With</h2>
+        <p>Modern, reliable technologies for robust web solutions</p>
+        <div class="tech-icons">
+            <div class="tech-item">HTML5 & CSS3</div>
+            <div class="tech-item">JavaScript</div>
+            <div class="tech-item">React</div>
+            <div class="tech-item">Node.js</div>
+            <div class="tech-item">WordPress</div>
+            <div class="tech-item">PHP</div>
+            <div class="tech-item">Bootstrap</div>
+        </div>
+    </div>
+
+    <div class="pricing-section">
+        <h2>Web Development Packages</h2>
+        <p>Professional websites tailored to your business needs and budget</p>
+        
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Landing Page</h3>
+                <div class="price">R3,500<span>/project</span></div>
+                <ul class="features-list">
+                    <li>Single Page Website</li>
+                    <li>Responsive Design</li>
+                    <li>Contact Form</li>
+                    <li>Basic SEO Setup</li>
+                    <li>Social Media Integration</li>
+                    <li>2 Rounds of Revisions</li>
+                    <li>30 Days Support</li>
+                </ul>
+                <button class="cta-button">Get Started</button>
+            </div>
+            
+            <div class="pricing-card featured">
+                <h3>Business Website</h3>
+                <div class="price">R8,500<span>/project</span></div>
+                <ul class="features-list">
+                    <li>Up to 8 Pages</li>
+                    <li>Custom Design</li>
+                    <li>Content Management System</li>
+                    <li>Advanced SEO Optimization</li>
+                    <li>Contact Forms & Analytics</li>
+                    <li>Speed Optimization</li>
+                    <li>5 Rounds of Revisions</li>
+                    <li>90 Days Support</li>
+                </ul>
+                <button class="cta-button">Most Popular</button>
+            </div>
+            
+            <div class="pricing-card">
+                <h3>E-commerce Store</h3>
+                <div class="price">R15,000<span>/project</span></div>
+                <ul class="features-list">
+                    <li>Full Online Store</li>
+                    <li>Payment Gateway Integration</li>
+                    <li>Product Management System</li>
+                    <li>Inventory Management</li>
+                    <li>Order Management</li>
+                    <li>Customer Accounts</li>
+                    <li>Security Features</li>
+                    <li>6 Months Support</li>
+                </ul>
+                <button class="cta-button">Contact for Details</button>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h2>Why Choose My Web Development Services?</h2>
+        <p>With years of experience in web development and a passion for creating exceptional digital experiences, I bring both technical expertise and creative vision to every project. I understand that your website is often the first impression potential customers have of your business, and I ensure it's a great one.</p>
+        
+        <p>My development process focuses on collaboration, communication, and delivering results that exceed expectations. From initial concept to final launch, I work closely with you to ensure your website not only looks amazing but also performs exceptionally and drives real business results.</p>
+    </div>
+
+    <div class="cta-section">
+        <h2>Ready to Build Your Dream Website?</h2>
+        <p>Let's discuss your project and create a website that grows your business.</p>
+        <a href="mailto:nehelomngubane.info" class="cta-button">Start Your Web Project</a>
+        <br>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">Or call me at +27 662 161 739 for a free consultation</p>
+    </div>
+
+    <footer>
+        <p>Copyright &copy; 2023 My Business</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,515 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Brand Management - My Business</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <style>
+        .service-hero {
+            background: linear-gradient(135deg, #9B6B6E 0%, #7a5456 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .service-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            padding: 0;
+            margin-top: 0;
+        }
+        
+        .service-hero p {
+            font-size: 1.3rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem auto;
+            max-width: 1000px;
+            padding: 0 2rem;
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid #9B6B6E;
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 8px 25px rgba(155, 107, 110, 0.2);
+        }
+        
+        .feature-card h3 {
+            color: #9B6B6E;
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+        
+        .pricing-section {
+            background: linear-gradient(135deg, #f4f6f8 0%, #e8ecef 100%);
+            padding: 3rem 2rem;
+            margin: 3rem 0;
+            text-align: center;
+        }
+        
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 900px;
+            margin: 2rem auto;
+        }
+        
+        .pricing-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            position: relative;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .pricing-card.featured {
+            border: 3px solid #9B6B6E;
+            transform: scale(1.05);
+        }
+        
+        .pricing-card h3 {
+            color: #9B6B6E;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .price {
+            font-size: 2.5rem;
+            color: #020508;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        
+        .price span {
+            font-size: 1rem;
+            color: #666;
+        }
+        
+        .features-list {
+            list-style: none;
+            padding: 0;
+            margin: 2rem 0;
+            text-align: left;
+        }
+        
+        .features-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .features-list li:before {
+            content: "✓";
+            color: #9B6B6E;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+        
+        .cta-section {
+            background: #020508;
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            margin: 3rem 0;
+        }
+        
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-button {
+            background: #9B6B6E;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+            text-decoration: none;
+            margin-top: 1rem;
+            margin: 0.5rem;
+        }
+        
+        .cta-button:hover {
+            background: #7a5456;
+            transform: scale(1.05);
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin: 2rem auto;
+            padding: 0.8rem 1.5rem;
+            background: #9B6B6E;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.3s ease;
+        }
+        
+        .back-link:hover {
+            background: #7a5456;
+        }
+        
+        .consultation-booking {
+            background: linear-gradient(135deg, #9B6B6E 0%, #7a5456 100%);
+            color: white;
+            padding: 3rem 2rem;
+            margin: 3rem auto;
+            max-width: 700px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        
+        .booking-form {
+            max-width: 500px;
+            margin: 2rem auto;
+            text-align: left;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            box-sizing: border-box;
+        }
+        
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+        
+        .submit-button {
+            background: white;
+            color: #9B6B6E;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+        
+        .submit-button:hover {
+            background: #f4f6f8;
+            transform: scale(1.02);
+        }
+        
+        .brand-process {
+            background: #f8f9fa;
+            padding: 2rem;
+            margin: 3rem auto;
+            max-width: 800px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .process-step {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        .step-number {
+            background: #9B6B6E;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem auto;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .process-step h4 {
+            color: #9B6B6E;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#contact">Contact Me</a>
+    </nav>
+
+    <div class="service-hero">
+        <h1>Brand Management</h1>
+        <p>Build a powerful, cohesive brand identity that resonates with your audience and drives business growth. From logo design to brand strategy, I help you create a memorable brand that stands out.</p>
+    </div>
+
+    <div style="text-align: center; margin: 2rem;">
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </div>
+
+    <div class="features-grid">
+        <div class="feature-card">
+            <h3>Brand Identity Development</h3>
+            <p>Create a comprehensive brand identity that includes logo design, color palettes, typography, and visual guidelines. I help you develop a cohesive brand that communicates your values and connects with your target audience.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Brand Strategy & Positioning</h3>
+            <p>Develop strategic brand positioning that differentiates you from competitors. I help you define your brand's unique value proposition, target audience, and messaging framework for consistent communication.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Brand Guidelines & Standards</h3>
+            <p>Comprehensive brand style guides that ensure consistency across all touchpoints. From business cards to websites, maintain professional brand standards that build recognition and trust.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Rebranding & Refresh</h3>
+            <p>Revitalize existing brands with strategic updates that reflect growth and evolution. I help you modernize your brand while maintaining equity and customer recognition you've already built.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Brand Messaging & Voice</h3>
+            <p>Develop compelling brand messaging and tone of voice that resonates with your audience. Create consistent communication that builds emotional connections and drives customer loyalty.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Brand Asset Creation</h3>
+            <p>Design complete suite of brand assets including business cards, letterheads, social media templates, and marketing materials. Everything you need to present a professional brand image.</p>
+        </div>
+    </div>
+
+    <div class="brand-process">
+        <h2>My Brand Development Process</h2>
+        <p>A proven methodology that delivers exceptional brand results</p>
+        <div class="process-steps">
+            <div class="process-step">
+                <div class="step-number">1</div>
+                <h4>Discovery</h4>
+                <p>Understanding your business, goals, and target audience through comprehensive research and consultation.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">2</div>
+                <h4>Strategy</h4>
+                <p>Developing brand positioning, messaging framework, and visual direction based on insights gathered.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">3</div>
+                <h4>Design</h4>
+                <p>Creating visual identity elements including logo, colors, typography, and brand guidelines.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">4</div>
+                <h4>Implementation</h4>
+                <p>Rolling out your new brand across all touchpoints with ongoing support and refinement.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="consultation-booking">
+        <h2>Book Your Free Brand Consultation</h2>
+        <p>Schedule a 30-minute consultation to discuss your brand goals and how I can help you achieve them.</p>
+        
+        <form class="booking-form" action="#" method="POST">
+            <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone">
+            </div>
+            
+            <div class="form-group">
+                <label for="company">Company Name</label>
+                <input type="text" id="company" name="company">
+            </div>
+            
+            <div class="form-group">
+                <label for="service-type">Brand Service Interest *</label>
+                <select id="service-type" name="service-type" required>
+                    <option value="">Select a service</option>
+                    <option value="new-brand">New Brand Development</option>
+                    <option value="rebrand">Rebranding Existing Business</option>
+                    <option value="brand-refresh">Brand Refresh/Update</option>
+                    <option value="brand-guidelines">Brand Guidelines Creation</option>
+                    <option value="brand-audit">Brand Audit & Strategy</option>
+                    <option value="not-sure">Not Sure - Need Consultation</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="timeline">Project Timeline</label>
+                <select id="timeline" name="timeline">
+                    <option value="">Select timeline</option>
+                    <option value="asap">ASAP (Rush Project)</option>
+                    <option value="1-month">Within 1 Month</option>
+                    <option value="2-3-months">2-3 Months</option>
+                    <option value="3-6-months">3-6 Months</option>
+                    <option value="flexible">Flexible Timeline</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="budget">Estimated Budget Range</label>
+                <select id="budget" name="budget">
+                    <option value="">Select budget range</option>
+                    <option value="under-5k">Under R5,000</option>
+                    <option value="5k-15k">R5,000 - R15,000</option>
+                    <option value="15k-30k">R15,000 - R30,000</option>
+                    <option value="30k-plus">R30,000+</option>
+                    <option value="discuss">Let's Discuss</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Tell Me About Your Brand Goals *</label>
+                <textarea id="message" name="message" placeholder="Describe your business, current brand challenges, and what you hope to achieve with brand management..." required></textarea>
+            </div>
+            
+            <button type="submit" class="submit-button">Book Free Consultation</button>
+        </form>
+        
+        <p style="margin-top: 2rem; font-size: 0.9rem;">
+            I'll respond within 24 hours to schedule our consultation call. 
+            You can also reach me directly at +27 662 161 739.
+        </p>
+    </div>
+
+    <div class="pricing-section">
+        <h2>Brand Management Packages</h2>
+        <p>Comprehensive brand solutions for businesses of all sizes</p>
+        
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Brand Essentials</h3>
+                <div class="price">R8,500<span>/project</span></div>
+                <ul class="features-list">
+                    <li>Logo Design (3 Concepts)</li>
+                    <li>Color Palette Development</li>
+                    <li>Typography Selection</li>
+                    <li>Basic Brand Guidelines</li>
+                    <li>Business Card Design</li>
+                    <li>Letterhead Template</li>
+                    <li>3 Rounds of Revisions</li>
+                    <li>30 Days Support</li>
+                </ul>
+                <button class="cta-button">Get Started</button>
+            </div>
+            
+            <div class="pricing-card featured">
+                <h3>Complete Brand Package</h3>
+                <div class="price">R18,500<span>/project</span></div>
+                <ul class="features-list">
+                    <li>Full Brand Strategy Development</li>
+                    <li>Logo & Identity System</li>
+                    <li>Comprehensive Brand Guidelines</li>
+                    <li>Marketing Material Templates</li>
+                    <li>Social Media Brand Kit</li>
+                    <li>Brand Voice & Messaging</li>
+                    <li>Unlimited Revisions</li>
+                    <li>90 Days Support</li>
+                </ul>
+                <button class="cta-button">Most Popular</button>
+            </div>
+            
+            <div class="pricing-card">
+                <h3>Enterprise Branding</h3>
+                <div class="price">R35,000<span>/project</span></div>
+                <ul class="features-list">
+                    <li>Complete Brand Audit</li>
+                    <li>Strategic Brand Positioning</li>
+                    <li>Full Identity System</li>
+                    <li>Digital Brand Assets</li>
+                    <li>Brand Implementation Plan</li>
+                    <li>Staff Brand Training</li>
+                    <li>6 Months Brand Management</li>
+                    <li>Ongoing Consultation</li>
+                </ul>
+                <button class="cta-button">Contact for Details</button>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h2>Why Choose My Brand Management Services?</h2>
+        <p>Strong brands don't happen by accident – they're built through strategic thinking, creative execution, and consistent implementation. With years of experience in brand development and digital marketing, I understand how to create brands that not only look great but also drive business results.</p>
+        
+        <p>My approach to brand management goes beyond just creating a pretty logo. I work with you to understand your business goals, target audience, and competitive landscape to develop a brand strategy that positions you for long-term success. Every element of your brand – from colors and fonts to messaging and tone – is carefully crafted to resonate with your audience and support your business objectives.</p>
+    </div>
+
+    <div class="cta-section">
+        <h2>Ready to Build a Powerful Brand?</h2>
+        <p>Let's create a brand that drives recognition, trust, and business growth.</p>
+        <a href="#consultation" class="cta-button">Book Free Consultation</a>
+        <a href="mailto:nehelomngubane.info" class="cta-button">Email Me Directly</a>
+        <br>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">Or call me at +27 662 161 739 to discuss your brand vision</p>
+    </div>
+
+    <footer>
+        <p>Copyright &copy; 2023 My Business</p>
+    </footer>
+    
+    <script>
+        // Simple form submission handler
+        document.querySelector('.booking-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your consultation request! I will contact you within 24 hours to schedule our call.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

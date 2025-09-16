@@ -1,0 +1,425 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up - My Business</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <style>
+        .signup-hero {
+            background: linear-gradient(135deg, #9B6B6E 0%, #7a5456 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .signup-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            padding: 0;
+            margin-top: 0;
+        }
+        
+        .signup-hero p {
+            font-size: 1.3rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .signup-container {
+            max-width: 600px;
+            margin: 2rem auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .signup-form {
+            text-align: left;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            box-sizing: border-box;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #9B6B6E;
+        }
+        
+        .form-group textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        .checkbox-group input[type="checkbox"] {
+            width: auto;
+            margin-right: 0.5rem;
+            transform: scale(1.2);
+        }
+        
+        .checkbox-group label {
+            margin-bottom: 0;
+            font-weight: normal;
+        }
+        
+        .required {
+            color: #e74c3c;
+        }
+        
+        .signup-button {
+            background: #9B6B6E;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+        
+        .signup-button:hover {
+            background: #7a5456;
+            transform: translateY(-2px);
+            box-shadow: 0px 4px 15px rgba(155, 107, 110, 0.3);
+        }
+        
+        .login-link {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #eee;
+        }
+        
+        .login-link a {
+            color: #9B6B6E;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .login-link a:hover {
+            text-decoration: underline;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin: 2rem auto;
+            padding: 0.8rem 1.5rem;
+            background: #9B6B6E;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.3s ease;
+        }
+        
+        .back-link:hover {
+            background: #7a5456;
+        }
+        
+        .benefits-section {
+            background: #f8f9fa;
+            padding: 2rem;
+            margin: 3rem auto;
+            max-width: 800px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .benefit-item {
+            text-align: center;
+            padding: 1rem;
+        }
+        
+        .benefit-icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            color: #9B6B6E;
+        }
+        
+        .benefit-item h4 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+        
+        .benefit-item p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#contact">Contact Me</a>
+    </nav>
+
+    <div class="signup-hero">
+        <h1> Join My Business Community</h1>
+        <p>Sign up today to get exclusive updates, special offers, and be the first to know about new services and opportunities.</p>
+    </div>
+
+    <div style="text-align: center; margin: 2rem;">
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </div>
+
+    <div class="signup-container">
+        <form class="signup-form" id="signupForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="firstName">First Name <span class="required">*</span></label>
+                    <input type="text" id="firstName" name="firstName" required>
+                </div>
+                <div class="form-group">
+                    <label for="lastName">Last Name <span class="required">*</span></label>
+                    <input type="text" id="lastName" name="lastName" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone">
+            </div>
+
+            <div class="form-group">
+                <label for="company">Company/Business Name</label>
+                <input type="text" id="company" name="company">
+            </div>
+
+            <div class="form-group">
+                <label for="businessType">Business Type</label>
+                <select id="businessType" name="businessType">
+                    <option value="">Select your business type</option>
+                    <option value="small-business">Small Business</option>
+                    <option value="startup">Startup</option>
+                    <option value="enterprise">Enterprise</option>
+                    <option value="non-profit">Non-Profit</option>
+                    <option value="freelancer">Freelancer</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="interests">Services You're Interested In</label>
+                <select id="interests" name="interests">
+                    <option value="">Select your primary interest</option>
+                    <option value="social-media">Social Media Management</option>
+                    <option value="seo-copywriting">SEO & Copywriting</option>
+                    <option value="brand-management">Brand Management</option>
+                    <option value="web-development">Web Development & Design</option>
+                    <option value="all-services">All Services</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="hearAbout">How did you hear about us?</label>
+                <select id="hearAbout" name="hearAbout">
+                    <option value="">Please select</option>
+                    <option value="google">Google Search</option>
+                    <option value="social-media">Social Media</option>
+                    <option value="referral">Friend/Colleague Referral</option>
+                    <option value="advertisement">Advertisement</option>
+                    <option value="event">Event/Conference</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                <label for="newsletter">I'd like to receive newsletters and updates</label>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the terms and conditions <span class="required">*</span></label>
+            </div>
+
+            <button type="submit" class="signup-button">Create My Account</button>
+        </form>
+
+        <div class="login-link">
+            <p>Already have an account? <a href="#login">Login here</a></p>
+        </div>
+    </div>
+
+    <!-- Rate My Service Form -->
+    <div class="rating-container">
+        <h2>Rate My Services</h2>
+        <p>Have you worked with me before? I'd love your feedback!</p>
+        
+        <form class="rating-form" id="ratingForm">
+            <div class="form-group">
+                <label for="serviceUsed">Which service did you use?</label>
+                <select id="serviceUsed" name="serviceUsed" required>
+                    <option value="">Select a service</option>
+                    <option value="social-media">Social Media Management</option>
+                    <option value="seo-copywriting">SEO & Copywriting</option>
+                    <option value="brand-management">Brand Management</option>
+                    <option value="web-development">Web Development & Design</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Overall Rating</label>
+                <div class="star-rating">
+                    <input type="radio" id="star5" name="rating" value="5">
+                    <label for="star5" class="star">★</label>
+                    <input type="radio" id="star4" name="rating" value="4">
+                    <label for="star4" class="star">★</label>
+                    <input type="radio" id="star3" name="rating" value="3">
+                    <label for="star3" class="star">★</label>
+                    <input type="radio" id="star2" name="rating" value="2">
+                    <label for="star2" class="star">★</label>
+                    <input type="radio" id="star1" name="rating" value="1">
+                    <label for="star1" class="star">★</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="feedback">Your Feedback</label>
+                <textarea id="feedback" name="feedback" placeholder="Share your experience working with me..." rows="4"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="clientName">Your Name (Optional)</label>
+                <input type="text" id="clientName" name="clientName" placeholder="For testimonial attribution">
+            </div>
+
+            <button type="submit" class="rating-button">Submit Rating</button>
+        </form>
+    </div>
+
+    <style>
+        .rating-container {
+            max-width: 600px;
+            margin: 4rem auto 2rem;
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .rating-container h2 {
+            color: #9B6B6E;
+            margin-bottom: 0.5rem;
+        }
+
+        .rating-container p {
+            color: #666;
+            margin-bottom: 2rem;
+        }
+
+        .rating-form {
+            text-align: left;
+        }
+
+        .star-rating {
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: center;
+            gap: 0.2rem;
+            margin: 1rem 0;
+        }
+
+        .star-rating input[type="radio"] {
+            display: none;
+        }
+
+        .star-rating .star {
+            font-size: 2rem;
+            color: #ddd;
+            cursor: pointer;
+            transition: color 0.2s ease;
+        }
+
+        .star-rating .star:hover,
+        .star-rating .star:hover ~ .star,
+        .star-rating input[type="radio"]:checked ~ .star {
+            color: #FFD700;
+        }
+
+        .rating-button {
+            background: #9B6B6E;
+            color: white;
+            padding: 0.8rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .rating-button:hover {
+            background: #7a5456;
+            transform: translateY(-2px);
+        }
+    </style>
+
+    <script>
+        // Handle signup form submission
+        document.getElementById('signupForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for signing up! Welcome to our community!');
+            this.reset();
+        });
+
+        // Handle rating form submission
+        document.getElementById('ratingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your feedback! Your rating helps me improve my services.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
